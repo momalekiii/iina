@@ -132,6 +132,12 @@
     "id": "dev.redshadow.iina-cast"
   },
   {
+    "name": "IINA Clips",
+    "url": "https://github.com/momalekiii/IINAClips",
+    "desc": "Save the last 20 seconds or a marked scene as an MP4 or GIF; requires ffmpeg.",
+    "id": "com.momalekiii.iinaclips"
+  },
+  {
     "name": "Interactive Zoom",
     "url": "https://github.com/claudiodekker/iina-interactive-zoom",
     "desc": "Zoom into the video with a draggable minimap and zoom gauge, like VLC's Interactive Zoom.",
